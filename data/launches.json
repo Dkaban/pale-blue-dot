@@ -1,29 +1,7 @@
 {
-  "updated": "2026-11-27T17:27:39.572440+00:00",
+  "updated": "2026-11-28T16:10:34.271910+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "Electron | Night Owls Never Sleep (StriX Launch 14)",
-      "net": "2026-11-27T00:15:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Launch Successful",
-      "lat": -39.262833,
-      "lon": 177.864469,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/?format=json"
-    },
-    {
-      "name": "Long March 6A | Unknown Payload",
-      "net": "2026-11-27T13:00:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
-      "lat": 38.8583,
-      "lon": 111.5802,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/?format=json"
-    },
     {
       "name": "Long March 6C | Unknown Payload",
       "net": "2026-11-29T03:50:00Z",
@@ -37,7 +15,7 @@
     },
     {
       "name": "Falcon 9 Block 5 | USSF-380",
-      "net": "2026-11-29T04:39:00Z",
+      "net": "2026-11-29T04:39:03Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -155,15 +133,37 @@
       "lon": -120.611,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | OneWeb 21",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "To Be Determined",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "SpaceX",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "status": "To Be Determined",
+      "lat": 28.458,
+      "lon": -80.528,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71df1dd0-d658-4762-b0bc-0fca6886aea7/?format=json"
     }
   ],
   "recent": [
     {
-      "name": "Long March 6A | Unknown Payload",
-      "net": "2026-11-27T13:00:00Z",
+      "name": "Long March 6A | Yaogan 50-04",
+      "net": "2026-11-27T13:05:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 38.8583,
       "lon": 111.5802,
       "country": "China",

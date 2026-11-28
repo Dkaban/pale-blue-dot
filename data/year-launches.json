@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-11-27T17:27:48.129920+00:00",
+  "updated": "2026-11-28T16:10:47.586357+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 284,
@@ -8,10 +8,10 @@
   "launches": [
     {
       "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
-      "name": "Long March 6A | Unknown Payload",
-      "net": "2026-11-27T13:00:00Z",
+      "name": "Long March 6A | Yaogan 50-04",
+      "net": "2026-11-27T13:05:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "site": "Taiyuan Satellite Launch Center, People's Republic of China",
       "pad": "Launch Complex 9A",
       "pad_id": 200,
