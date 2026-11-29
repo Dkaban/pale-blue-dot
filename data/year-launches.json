@@ -1,11 +1,39 @@
 {
   "year": 2026,
-  "updated": "2026-11-28T16:10:47.586357+00:00",
+  "updated": "2026-11-29T16:15:52.999702+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 284,
-  "geocoded": 284,
+  "total": 286,
+  "geocoded": 286,
   "launches": [
+    {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "net": "2026-11-29T15:47:23Z",
+      "provider": "SpaceX",
+      "status": "Payload Deployed",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "pad": "Space Launch Complex 40",
+      "pad_id": 80,
+      "country": "United States of America",
+      "lat": 28.56194122,
+      "lon": -80.57735736,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json"
+    },
+    {
+      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
+      "name": "Long March 6C | 4 satellites",
+      "net": "2026-11-29T03:53:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "status": "Launch Successful",
+      "site": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Complex 16 CZ-6C Pad",
+      "pad_id": 260,
+      "country": "China",
+      "lat": 38.86913,
+      "lon": 111.57956,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/?format=json"
+    },
     {
       "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
       "name": "Long March 6A | Yaogan 50-04",
