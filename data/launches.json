@@ -1,17 +1,28 @@
 {
-  "updated": "2026-12-02T04:27:58.437372+00:00",
+  "updated": "2026-12-03T09:02:09.755891+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "net": "2026-12-02T11:55:00Z",
+      "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+      "net": "2026-12-02T11:56:00Z",
       "provider": "ExPace",
       "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 40.969117,
       "lon": 100.343333,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
+    },
+    {
+      "name": "Soyuz 2.1b | 16 x Rassvet-3",
+      "net": "2026-12-02T21:00:00Z",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "status": "To Be Determined",
+      "lat": 62.925556,
+      "lon": 40.577778,
+      "country": "Russia",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | CHORUS",
@@ -56,6 +67,28 @@
       "lon": 110.936481,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-10T13:50:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "To Be Confirmed",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "net": "2026-12-13T00:20:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "To Be Confirmed",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
     },
     {
       "name": "Ariane 62 | Metop-SG B1",
@@ -122,42 +155,31 @@
       "lon": -52.775,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
-    },
-    {
-      "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "To Be Determined",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
-    },
-    {
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "To Be Determined",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "To Be Determined",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json"
     }
   ],
   "recent": [
+    {
+      "name": "Soyuz 2.1b | 16 x Rassvet-3",
+      "net": "2026-12-02T21:00:00Z",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "status": "To Be Determined",
+      "lat": 62.925556,
+      "lon": 40.577778,
+      "country": "Russia",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
+    },
+    {
+      "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+      "net": "2026-12-02T11:56:00Z",
+      "provider": "ExPace",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "status": "Launch Successful",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
+    },
     {
       "name": "Kinetica 1 | Tiangang Group 01",
       "net": "2026-12-01T01:49:00Z",
@@ -289,28 +311,6 @@
       "lon": -120.611,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-317",
-      "net": "2026-11-21T04:20:35Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/?format=json"
-    },
-    {
-      "name": "Long March 8A | SatNet LEO Group 30",
-      "net": "2026-11-20T11:59:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 19.597275,
-      "lon": 110.930753,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/?format=json"
     }
   ]
 }

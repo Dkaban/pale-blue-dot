@@ -1,11 +1,39 @@
 {
   "year": 2026,
-  "updated": "2026-12-02T04:28:17.641219+00:00",
+  "updated": "2026-12-03T09:02:24.629875+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 288,
-  "geocoded": 288,
+  "total": 290,
+  "geocoded": 290,
   "launches": [
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "name": "Soyuz 2.1b | 16 x Rassvet-3",
+      "net": "2026-12-02T21:00:00Z",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "status": "To Be Determined",
+      "site": "Plesetsk Cosmodrome, Russian Federation",
+      "pad": "Unknown Pad",
+      "pad_id": 48,
+      "country": "Russia",
+      "lat": 62.925556,
+      "lon": 40.577778,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
+    },
+    {
+      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+      "net": "2026-12-02T11:56:00Z",
+      "provider": "ExPace",
+      "status": "Launch Successful",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Area 95A",
+      "pad_id": 21,
+      "country": "China",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
+    },
     {
       "id": "8b46d360-6b3b-423f-9036-d5568e485624",
       "name": "Kinetica 1 | Tiangang Group 01",
