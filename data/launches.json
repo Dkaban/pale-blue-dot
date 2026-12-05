@@ -1,21 +1,10 @@
 {
-  "updated": "2026-12-04T15:57:00.871874+00:00",
+  "updated": "2026-12-05T16:21:58.973486+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "net": "2026-12-04T12:55:00Z",
-      "provider": "SpaceX",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Payload Deployed",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json"
-    },
-    {
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-04T20:17:56Z",
+      "net": "2026-12-05T19:48:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -26,7 +15,7 @@
     },
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-06T15:54:00Z",
+      "net": "2026-12-07T15:50:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -155,6 +144,17 @@
       "lon": -52.775,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+    },
+    {
+      "name": "Electron | BlackSky Gen-3 6",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Determined",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
     }
   ],
   "recent": [
@@ -163,7 +163,7 @@
       "net": "2026-12-04T12:55:00Z",
       "provider": "SpaceX",
       "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Payload Deployed",
+      "status": "Launch Successful",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "country": "United States of America",

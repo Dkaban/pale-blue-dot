@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-04T15:57:10.577311+00:00",
+  "updated": "2026-12-05T16:22:12.112390+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 291,
@@ -11,7 +11,7 @@
       "name": "Falcon 9 Block 5 | CHORUS",
       "net": "2026-12-04T12:55:00Z",
       "provider": "SpaceX",
-      "status": "Payload Deployed",
+      "status": "Launch Successful",
       "site": "Cape Canaveral SFS, FL, USA",
       "pad": "Space Launch Complex 40",
       "pad_id": 80,
