@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05T16:21:58.973486+00:00",
+  "updated": "2026-12-06T16:22:23.001475+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-05T19:48:00Z",
+      "net": "2026-12-05T21:00:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
@@ -159,6 +159,17 @@
   ],
   "recent": [
     {
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "net": "2026-12-05T21:00:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Launch Successful",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json"
+    },
+    {
       "name": "Falcon 9 Block 5 | CHORUS",
       "net": "2026-12-04T12:55:00Z",
       "provider": "SpaceX",
@@ -300,17 +311,6 @@
       "lon": -52.786838,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json"
-    },
-    {
-      "name": "Soyuz 2.1b | Progress MS-36 (97P)",
-      "net": "2026-11-24T10:17:46Z",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "location": "Baikonur Cosmodrome, Republic of Kazakhstan",
-      "status": "Launch Successful",
-      "lat": 45.996034,
-      "lon": 63.564003,
-      "country": "Kazakhstan",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/?format=json"
     }
   ]
 }

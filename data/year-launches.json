@@ -1,11 +1,25 @@
 {
   "year": 2026,
-  "updated": "2026-12-05T16:22:12.112390+00:00",
+  "updated": "2026-12-06T16:22:31.140001+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 291,
-  "geocoded": 291,
+  "total": 292,
+  "geocoded": 292,
   "launches": [
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "net": "2026-12-05T21:00:00Z",
+      "provider": "SpaceX",
+      "status": "Launch Successful",
+      "site": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "pad_id": 16,
+      "country": "United States of America",
+      "lat": 34.632,
+      "lon": -120.611,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json"
+    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
