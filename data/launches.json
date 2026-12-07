@@ -1,24 +1,13 @@
 {
-  "updated": "2026-12-06T16:22:23.001475+00:00",
+  "updated": "2026-12-07T20:46:07.162200+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-05T21:00:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json"
-    },
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "net": "2026-12-07T15:50:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
@@ -36,17 +25,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
     },
     {
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-10T07:00:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "status": "To Be Confirmed",
-      "lat": 19.59755,
-      "lon": 110.936481,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
-    },
-    {
       "name": "Falcon 9 Block 5 | NROL-53",
       "net": "2026-12-10T14:01:00Z",
       "provider": "SpaceX",
@@ -58,15 +36,48 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-11T03:10:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "status": "Go for Launch",
+      "lat": 38.863128,
+      "lon": 111.589567,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-321",
       "net": "2026-12-13T00:20:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
+    },
+    {
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-14T07:25:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "status": "Go for Launch",
+      "lat": 19.59755,
+      "lon": 110.936481,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "net": "2026-12-16T02:35:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "To Be Confirmed",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json"
     },
     {
       "name": "Ariane 62 | Metop-SG B1",
@@ -78,6 +89,17 @@
       "lon": -52.786838,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "net": "2026-12-18T21:14:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -113,17 +135,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "To Be Determined",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
-    },
-    {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "net": "2026-12-31T00:00:00Z",
       "provider": "SpaceX",
@@ -144,20 +155,20 @@
       "lon": -52.775,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
-    },
-    {
-      "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "To Be Determined",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
     }
   ],
   "recent": [
+    {
+      "name": "Falcon 9 Block 5 | OneWeb 21",
+      "net": "2026-12-07T15:50:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Launch Successful",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json"
+    },
     {
       "name": "Falcon 9 Block 5 | NROL-132",
       "net": "2026-12-05T21:00:00Z",
@@ -300,17 +311,6 @@
       "lon": -120.611,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=json"
-    },
-    {
-      "name": "Ariane 64 Block 2 | Amazon Leo (LE-04)",
-      "net": "2026-11-24T11:14:52Z",
-      "provider": "Arianespace",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "Launch Successful",
-      "lat": 5.256319,
-      "lon": -52.786838,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json"
     }
   ]
 }
