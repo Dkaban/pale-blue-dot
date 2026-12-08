@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-07T20:46:20.631798+00:00",
+  "updated": "2026-12-08T19:31:33.180749+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 293,
@@ -55,11 +55,11 @@
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "status": "Launch Successful",
       "site": "Plesetsk Cosmodrome, Russian Federation",
-      "pad": "Unknown Pad",
-      "pad_id": 48,
+      "pad": "43/4 (43R)",
+      "pad_id": 85,
       "country": "Russia",
-      "lat": 62.925556,
-      "lon": 40.577778,
+      "lat": 62.92883,
+      "lon": 40.457098,
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
     },
     {

@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-07T20:46:07.162200+00:00",
+  "updated": "2026-12-08T19:31:20.449604+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-07T15:50:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json"
-    },
     {
       "name": "Long March 4B | Unknown Payload",
       "net": "2026-12-09T23:25:00Z",
@@ -45,6 +34,17 @@
       "lon": 111.589567,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
+    },
+    {
+      "name": "Electron | BlackSky Gen-3 6",
+      "net": "2026-12-11T06:00:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Confirmed",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-321",
@@ -197,8 +197,8 @@
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "location": "Plesetsk Cosmodrome, Russian Federation",
       "status": "Launch Successful",
-      "lat": 62.925556,
-      "lon": 40.577778,
+      "lat": 62.92883,
+      "lon": 40.457098,
       "country": "Russia",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
     },
