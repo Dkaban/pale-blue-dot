@@ -1,11 +1,25 @@
 {
   "year": 2026,
-  "updated": "2026-12-09T22:26:28.881131+00:00",
+  "updated": "2026-12-11T00:10:11.955637+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 293,
-  "geocoded": 293,
+  "total": 294,
+  "geocoded": 294,
   "launches": [
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "name": "Long March 4B | Yaogan 56-22 to 27",
+      "net": "2026-12-09T23:27:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "status": "Launch Successful",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Area 94 (SLS-2 / 603)",
+      "pad_id": 22,
+      "country": "China",
+      "lat": 40.960482,
+      "lon": 100.298059,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
+    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -51,7 +65,7 @@
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "name": "Soyuz 2.1b | 16 x Rassvet-3",
-      "net": "2026-12-03T03:30:00Z",
+      "net": "2026-12-03T03:22:00Z",
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "status": "Launch Successful",
       "site": "Plesetsk Cosmodrome, Russian Federation",
@@ -386,7 +400,7 @@
     },
     {
       "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
-      "name": "Soyuz 2.1b/Fregat | Glonass-K1? (Kosmos 2621?)",
+      "name": "Soyuz 2.1b/Fregat | Glonass-K1 No. 21 (Kosmos 2621?)",
       "net": "2026-11-07T13:22:00Z",
       "provider": "Russian Space Forces",
       "status": "Launch Successful",
