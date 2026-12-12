@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11T00:09:57.801186+00:00",
+  "updated": "2026-12-12T00:29:25.533069+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-11T03:10:00Z",
+      "name": "Long March 4B | Gaofen 7-02",
+      "net": "2026-12-11T03:11:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 38.863128,
       "lon": 111.589567,
       "country": "China",
@@ -15,10 +15,10 @@
     },
     {
       "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-      "net": "2026-12-11T06:00:00Z",
+      "net": "2026-12-11T13:30:00Z",
       "provider": "Russian Space Forces",
       "location": "Plesetsk Cosmodrome, Russian Federation",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 62.927319,
       "lon": 40.574897,
       "country": "Russia",
@@ -29,7 +29,7 @@
       "net": "2026-12-11T14:00:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
@@ -37,7 +37,7 @@
     },
     {
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-12T12:45:00Z",
+      "net": "2026-12-13T12:15:00Z",
       "provider": "Rocket Lab",
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "status": "Go for Launch",
@@ -147,10 +147,10 @@
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-22T00:00:00Z",
+      "net": "2026-12-22T20:16:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
-      "status": "To Be Determined",
+      "status": "Go for Launch",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
@@ -158,6 +158,39 @@
     }
   ],
   "recent": [
+    {
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-11T14:00:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Launch Successful",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
+    },
+    {
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "net": "2026-12-11T13:30:00Z",
+      "provider": "Russian Space Forces",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "status": "Launch Successful",
+      "lat": 62.927319,
+      "lon": 40.574897,
+      "country": "Russia",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
+    },
+    {
+      "name": "Long March 4B | Gaofen 7-02",
+      "net": "2026-12-11T03:11:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "status": "Launch Successful",
+      "lat": 38.863128,
+      "lon": 111.589567,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
+    },
     {
       "name": "Long March 4B | Yaogan 56-22 to 27",
       "net": "2026-12-09T23:27:00Z",
@@ -278,39 +311,6 @@
       "lon": 111.5802,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/?format=json"
-    },
-    {
-      "name": "Electron | Night Owls Never Sleep (StriX Launch 14)",
-      "net": "2026-11-27T00:15:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Launch Successful",
-      "lat": -39.262833,
-      "lon": 177.864469,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/?format=json"
-    },
-    {
-      "name": "Long March 2D | Yaogan 49 Group 01",
-      "net": "2026-11-26T09:38:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Xichang Satellite Launch Center, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 28.247059,
-      "lon": 102.029008,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/?format=json"
-    },
-    {
-      "name": "Long March 2F/G | Shenzhou 24",
-      "net": "2026-11-25T00:18:52Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 40.957893,
-      "lon": 100.290944,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/?format=json"
     }
   ]
 }
