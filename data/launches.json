@@ -1,29 +1,7 @@
 {
-  "updated": "2026-12-15T03:36:25.232096+00:00",
+  "updated": "2026-12-16T02:56:30.446197+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "Long March 12 | SatNet LEO Group 31",
-      "net": "2026-12-14T07:25:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 19.59755,
-      "lon": 110.936481,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
-    },
-    {
-      "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
-      "net": "2026-12-14T12:34:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Launch Successful",
-      "lat": -39.262833,
-      "lon": 177.864469,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
-    },
     {
       "name": "Kinetica 1 | Unknown Payload",
       "net": "2026-12-16T03:15:00Z",
@@ -106,7 +84,7 @@
       "net": "2026-12-20T21:00:00Z",
       "provider": "SpaceX",
       "location": "SpaceX Starbase, TX, USA",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 25.99677,
       "lon": -97.15799,
       "country": "United States of America",
@@ -124,6 +102,17 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
     },
     {
+      "name": "Electron | LOXSAT 1",
+      "net": "2026-12-21T01:45:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Confirmed",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
+    },
+    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "net": "2026-12-22T20:16:00Z",
       "provider": "SpaceX",
@@ -136,10 +125,10 @@
     },
     {
       "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T09:44:00Z",
+      "net": "2026-12-23T09:44:25Z",
       "provider": "Avio S.p.A",
       "location": "Guiana Space Centre, French Guiana",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 5.236,
       "lon": -52.775,
       "country": "French Guiana",
@@ -155,6 +144,17 @@
       "lon": -80.57735736,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/?format=json"
+    },
+    {
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Determined",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
     }
   ],
   "recent": [
