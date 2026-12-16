@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16T02:56:30.446197+00:00",
+  "updated": "2026-12-16T17:57:25.297298+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-16T03:15:00Z",
+      "name": "Kinetica 1 | 2 satellites",
+      "net": "2026-12-16T03:21:00Z",
       "provider": "CAS Space",
       "location": "Haiyang Oriental Spaceport",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 35.15,
       "lon": 120.766667,
       "country": "China",
@@ -18,7 +18,7 @@
       "net": "2026-12-16T17:30:00Z",
       "provider": "Rocket Lab",
       "location": "Wallops Flight Facility, Virginia, USA",
-      "status": "Go for Launch",
+      "status": "On Hold",
       "lat": 37.833262,
       "lon": -75.488235,
       "country": "United States of America",
@@ -26,7 +26,7 @@
     },
     {
       "name": "Falcon 9 Block 5 | USSF-491",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T02:25:37Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -159,6 +159,28 @@
   ],
   "recent": [
     {
+      "name": "HASTE | Blizzard",
+      "net": "2026-12-16T17:30:00Z",
+      "provider": "Rocket Lab",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "status": "On Hold",
+      "lat": 37.833262,
+      "lon": -75.488235,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
+    },
+    {
+      "name": "Kinetica 1 | 2 satellites",
+      "net": "2026-12-16T03:21:00Z",
+      "provider": "CAS Space",
+      "location": "Haiyang Oriental Spaceport",
+      "status": "Launch Successful",
+      "lat": 35.15,
+      "lon": 120.766667,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
+    },
+    {
       "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
       "net": "2026-12-14T12:34:00Z",
       "provider": "Rocket Lab",
@@ -289,28 +311,6 @@
       "lon": 100.343333,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
-    },
-    {
-      "name": "Kinetica 1 | Tiangang Group 01",
-      "net": "2026-12-01T01:49:00Z",
-      "provider": "CAS Space",
-      "location": "Haiyang Oriental Spaceport",
-      "status": "Launch Successful",
-      "lat": 21.133333,
-      "lon": 112.683333,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-380",
-      "net": "2026-11-30T04:22:05Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/?format=json"
     }
   ]
 }
