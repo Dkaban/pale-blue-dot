@@ -1,40 +1,7 @@
 {
-  "updated": "2026-12-17T14:20:48.668950+00:00",
+  "updated": "2026-12-18T13:51:19.268847+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "HASTE | Blizzard",
-      "net": "2026-12-16T20:39:00Z",
-      "provider": "Rocket Lab",
-      "location": "Wallops Flight Facility, Virginia, USA",
-      "status": "Payload Deployed",
-      "lat": 37.833262,
-      "lon": -75.488235,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "net": "2026-12-17T06:19:16Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json"
-    },
-    {
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-18T00:36:00Z",
-      "provider": "Arianespace",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "Go for Launch",
-      "lat": 5.256319,
-      "lon": -52.786838,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
-    },
     {
       "name": "Long March 6A | Unknown Payload",
       "net": "2026-12-18T17:10:00Z",
@@ -45,6 +12,17 @@
       "lon": 111.5802,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
+    },
+    {
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-19T00:37:05Z",
+      "provider": "Arianespace",
+      "location": "Guiana Space Centre, French Guiana",
+      "status": "To Be Confirmed",
+      "lat": 5.256319,
+      "lon": -52.786838,
+      "country": "French Guiana",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -59,7 +37,7 @@
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-19T16:35:00Z",
+      "net": "2026-12-20T20:45:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -81,21 +59,32 @@
     },
     {
       "name": "Long March 8A | SatNet LEO Group TBD?",
-      "net": "2026-12-20T23:00:00Z",
+      "net": "2026-12-21T00:40:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Wenchang Space Launch Site, People's Republic of China",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 19.597275,
       "lon": 110.930753,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
     },
     {
+      "name": "Kuaizhou 11 | Unknown Payload",
+      "net": "2026-12-21T18:35:00Z",
+      "provider": "ExPace",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "status": "Go for Launch",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+    },
+    {
       "name": "Electron | LOXSAT 1",
-      "net": "2026-12-21T01:45:00Z",
+      "net": "2026-12-22T01:45:00Z",
       "provider": "Rocket Lab",
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": -39.260881,
       "lon": 177.865826,
       "country": "New Zealand",
@@ -124,37 +113,48 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
     },
     {
-      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "status": "To Be Determined",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/?format=json"
+      "name": "Long March 2C | Unknown Payload",
+      "net": "2026-12-24T14:25:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Xichang Satellite Launch Center, People's Republic of China",
+      "status": "Go for Launch",
+      "lat": 28.247059,
+      "lon": 102.029008,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
     },
     {
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "To Be Determined",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-26T10:00:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "status": "To Be Confirmed",
+      "lat": 40.960482,
+      "lon": 100.298059,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
     },
     {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "To Be Determined",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json"
+      "name": "Smart Dragon 3 | Unknown Payload",
+      "net": "2026-12-27T00:00:00Z",
+      "provider": "China Rocket Co. Ltd.",
+      "location": "Haiyang Oriental Spaceport",
+      "status": "To Be Confirmed",
+      "lat": 35.391667,
+      "lon": 119.598667,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+    },
+    {
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-28T20:00:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "status": "To Be Confirmed",
+      "lat": 19.59755,
+      "lon": 110.936481,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
     }
   ],
   "recent": [
