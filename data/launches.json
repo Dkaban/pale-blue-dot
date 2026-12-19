@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-18T13:51:19.268847+00:00",
+  "updated": "2026-12-19T13:14:17.333632+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Long March 6A | Unknown Payload",
-      "net": "2026-12-18T17:10:00Z",
+      "name": "Long March 6A | Yaogan 50-05",
+      "net": "2026-12-18T17:12:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 38.8583,
       "lon": 111.5802,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
     },
     {
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-19T00:37:05Z",
-      "provider": "Arianespace",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "To Be Confirmed",
-      "lat": 5.256319,
-      "lon": -52.786838,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
-    },
-    {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T08:53:00Z",
+      "net": "2026-12-19T11:18:00Z",
       "provider": "SpaceX",
       "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Go for Launch",
+      "status": "Launch in Flight",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
+    },
+    {
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-20T00:36:00Z",
+      "provider": "Arianespace",
+      "location": "Guiana Space Centre, French Guiana",
+      "status": "Go for Launch",
+      "lat": 5.256319,
+      "lon": -52.786838,
+      "country": "French Guiana",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -80,28 +80,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
     },
     {
-      "name": "Electron | LOXSAT 1",
-      "net": "2026-12-22T01:45:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Go for Launch",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-22T20:16:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Go for Launch",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
-    },
-    {
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-23T09:44:25Z",
       "provider": "Avio S.p.A",
@@ -111,6 +89,17 @@
       "lon": -52.775,
       "country": "French Guiana",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-23T20:02:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
     },
     {
       "name": "Long March 2C | Unknown Payload",
@@ -125,10 +114,10 @@
     },
     {
       "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-26T10:00:00Z",
+      "net": "2026-12-26T11:40:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 40.960482,
       "lon": 100.298059,
       "country": "China",
@@ -146,6 +135,17 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
     },
     {
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "net": "2026-12-28T01:48:00Z",
+      "provider": "SpaceX",
+      "location": "Vandenberg SFB, CA, USA",
+      "status": "Go for Launch",
+      "lat": 34.632,
+      "lon": -120.611,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+    },
+    {
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "net": "2026-12-28T20:00:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
@@ -158,6 +158,28 @@
     }
   ],
   "recent": [
+    {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "net": "2026-12-19T11:18:00Z",
+      "provider": "SpaceX",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "status": "Launch in Flight",
+      "lat": 28.56194122,
+      "lon": -80.57735736,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
+    },
+    {
+      "name": "Long March 6A | Yaogan 50-05",
+      "net": "2026-12-18T17:12:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "status": "Launch Successful",
+      "lat": 38.8583,
+      "lon": 111.5802,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
+    },
     {
       "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T06:19:16Z",
@@ -174,7 +196,7 @@
       "net": "2026-12-16T20:39:00Z",
       "provider": "Rocket Lab",
       "location": "Wallops Flight Facility, Virginia, USA",
-      "status": "Payload Deployed",
+      "status": "Launch Successful",
       "lat": 37.833262,
       "lon": -75.488235,
       "country": "United States of America",
@@ -289,28 +311,6 @@
       "lon": -120.611,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "net": "2026-12-04T12:55:00Z",
-      "provider": "SpaceX",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Launch Successful",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json"
-    },
-    {
-      "name": "Soyuz 2.1b | 16 x Rassvet-3",
-      "net": "2026-12-03T03:22:00Z",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "location": "Plesetsk Cosmodrome, Russian Federation",
-      "status": "Launch Successful",
-      "lat": 62.92883,
-      "lon": 40.457098,
-      "country": "Russia",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
     }
   ]
 }
