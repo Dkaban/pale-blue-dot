@@ -1,43 +1,10 @@
 {
-  "updated": "2026-12-19T13:14:17.333632+00:00",
+  "updated": "2026-12-20T13:17:44.940581+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Long March 6A | Yaogan 50-05",
-      "net": "2026-12-18T17:12:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 38.8583,
-      "lon": 111.5802,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T11:18:00Z",
-      "provider": "SpaceX",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Launch in Flight",
-      "lat": 28.56194122,
-      "lon": -80.57735736,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
-    },
-    {
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-20T00:36:00Z",
-      "provider": "Arianespace",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "Go for Launch",
-      "lat": 5.256319,
-      "lon": -52.786838,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
-    },
-    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:45:00Z",
+      "net": "2026-12-20T20:59:29Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -78,6 +45,28 @@
       "lon": 100.343333,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+    },
+    {
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-22T00:36:00Z",
+      "provider": "Arianespace",
+      "location": "Guiana Space Centre, French Guiana",
+      "status": "Go for Launch",
+      "lat": 5.256319,
+      "lon": -52.786838,
+      "country": "French Guiana",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+    },
+    {
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "net": "2026-12-22T01:45:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "Go for Launch",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
     },
     {
       "name": "Vega-C | IRIDE 1",
@@ -155,6 +144,17 @@
       "lon": 110.936481,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+    },
+    {
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Determined",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
     }
   ],
   "recent": [
@@ -163,7 +163,7 @@
       "net": "2026-12-19T11:18:00Z",
       "provider": "SpaceX",
       "location": "Cape Canaveral SFS, FL, USA",
-      "status": "Launch in Flight",
+      "status": "Launch Successful",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "country": "United States of America",

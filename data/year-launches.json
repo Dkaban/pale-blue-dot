@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-19T13:14:33.365455+00:00",
+  "updated": "2026-12-20T13:17:54.060817+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 305,
@@ -11,7 +11,7 @@
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "net": "2026-12-19T11:18:00Z",
       "provider": "SpaceX",
-      "status": "Launch in Flight",
+      "status": "Launch Successful",
       "site": "Cape Canaveral SFS, FL, USA",
       "pad": "Space Launch Complex 40",
       "pad_id": 80,
