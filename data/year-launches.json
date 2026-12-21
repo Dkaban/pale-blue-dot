@@ -1,11 +1,25 @@
 {
   "year": 2026,
-  "updated": "2026-12-20T13:17:54.060817+00:00",
+  "updated": "2026-12-21T16:52:16.299360+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 305,
-  "geocoded": 305,
+  "total": 306,
+  "geocoded": 306,
   "launches": [
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "name": "Long March 8A | SatNet LEO Group 32",
+      "net": "2026-12-21T00:46:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "status": "Launch Successful",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "pad": "Commercial LC-1",
+      "pad_id": 218,
+      "country": "China",
+      "lat": 19.597275,
+      "lon": 110.930753,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
+    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
