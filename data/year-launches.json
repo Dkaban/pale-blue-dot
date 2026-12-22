@@ -1,11 +1,39 @@
 {
   "year": 2026,
-  "updated": "2026-12-21T16:52:16.299360+00:00",
+  "updated": "2026-12-22T14:59:28.962970+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 306,
-  "geocoded": 306,
+  "total": 308,
+  "geocoded": 308,
   "launches": [
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-21T21:13:57Z",
+      "provider": "SpaceX",
+      "status": "Payload Deployed",
+      "site": "SpaceX Starbase, TX, USA",
+      "pad": "Orbital Launch Pad 2",
+      "pad_id": 235,
+      "country": "United States of America",
+      "lat": 25.99677,
+      "lon": -97.15799,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+    },
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "net": "2026-12-21T18:37:00Z",
+      "provider": "ExPace",
+      "status": "Launch Successful",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Area 95A",
+      "pad_id": 21,
+      "country": "China",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+    },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group 32",

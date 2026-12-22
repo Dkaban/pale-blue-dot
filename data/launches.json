@@ -1,24 +1,13 @@
 {
-  "updated": "2026-12-21T16:52:03.343786+00:00",
+  "updated": "2026-12-22T14:59:18.294683+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Long March 8A | SatNet LEO Group 32",
-      "net": "2026-12-21T00:46:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 19.597275,
-      "lon": 110.930753,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
-    },
-    {
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "net": "2026-12-21T18:35:00Z",
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "net": "2026-12-21T18:37:00Z",
       "provider": "ExPace",
       "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Go for Launch",
+      "status": "Launch Successful",
       "lat": 40.969117,
       "lon": 100.343333,
       "country": "China",
@@ -26,10 +15,10 @@
     },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:01:35Z",
+      "net": "2026-12-21T21:13:57Z",
       "provider": "SpaceX",
       "location": "SpaceX Starbase, TX, USA",
-      "status": "Go for Launch",
+      "status": "Payload Deployed",
       "lat": 25.99677,
       "lon": -97.15799,
       "country": "United States of America",
@@ -37,7 +26,7 @@
     },
     {
       "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-22T00:36:00Z",
+      "net": "2026-12-23T00:36:00Z",
       "provider": "Arianespace",
       "location": "Guiana Space Centre, French Guiana",
       "status": "Go for Launch",
@@ -56,17 +45,6 @@
       "lon": 177.865826,
       "country": "New Zealand",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
-    },
-    {
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T09:44:25Z",
-      "provider": "Avio S.p.A",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "Go for Launch",
-      "lat": 5.236,
-      "lon": -52.775,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -91,6 +69,28 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
     },
     {
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T05:15:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Confirmed",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+    },
+    {
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-26T09:44:25Z",
+      "provider": "Avio S.p.A",
+      "location": "Guiana Space Centre, French Guiana",
+      "status": "To Be Confirmed",
+      "lat": 5.236,
+      "lon": -52.775,
+      "country": "French Guiana",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+    },
+    {
       "name": "Long March 4B | Unknown Payload",
       "net": "2026-12-26T11:40:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
@@ -102,13 +102,13 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
     },
     {
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-27T00:00:00Z",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "net": "2026-12-27T00:50:00Z",
       "provider": "China Rocket Co. Ltd.",
       "location": "Haiyang Oriental Spaceport",
-      "status": "To Be Confirmed",
-      "lat": 35.391667,
-      "lon": 119.598667,
+      "status": "Go for Launch",
+      "lat": 36.631333,
+      "lon": 121.198361,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
     },
@@ -146,18 +146,40 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
     },
     {
-      "name": "Electron | BlackSky Gen-3 7",
+      "name": "Long March 12A | Flight 2",
       "net": "2026-12-31T00:00:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
       "status": "To Be Determined",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+      "lat": 40.891596,
+      "lon": 100.217289,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json"
     }
   ],
   "recent": [
+    {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-21T21:13:57Z",
+      "provider": "SpaceX",
+      "location": "SpaceX Starbase, TX, USA",
+      "status": "Payload Deployed",
+      "lat": 25.99677,
+      "lon": -97.15799,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+    },
+    {
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "net": "2026-12-21T18:37:00Z",
+      "provider": "ExPace",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "status": "Launch Successful",
+      "lat": 40.969117,
+      "lon": 100.343333,
+      "country": "China",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+    },
     {
       "name": "Long March 8A | SatNet LEO Group 32",
       "net": "2026-12-21T00:46:00Z",
@@ -289,28 +311,6 @@
       "lon": 111.589567,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
-    },
-    {
-      "name": "Long March 4B | Yaogan 56-22 to 27",
-      "net": "2026-12-09T23:27:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "status": "Launch Successful",
-      "lat": 40.960482,
-      "lon": 100.298059,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
-    },
-    {
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-07T15:50:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
-      "status": "Launch Successful",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json"
     }
   ]
 }
