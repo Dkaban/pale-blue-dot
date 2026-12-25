@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-24T14:50:18.749026+00:00",
+  "updated": "2026-12-25T14:46:24.463733+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
-    {
-      "name": "Long March 2C | Unknown Payload",
-      "net": "2026-12-24T14:27:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "location": "Xichang Satellite Launch Center, People's Republic of China",
-      "status": "Launch in Flight",
-      "lat": 28.247059,
-      "lon": 102.029008,
-      "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
-    },
     {
       "name": "Long March 4B | Unknown Payload",
       "net": "2026-12-26T11:40:00Z",
@@ -23,17 +12,6 @@
       "lon": 100.298059,
       "country": "China",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
-    },
-    {
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-26T12:45:00Z",
-      "provider": "Rocket Lab",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "status": "Go for Launch",
-      "lat": -39.260881,
-      "lon": 177.865826,
-      "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -58,15 +36,15 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2026-12-28T01:48:00Z",
-      "provider": "SpaceX",
-      "location": "Vandenberg SFB, CA, USA",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-27T12:15:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "status": "Go for Launch",
-      "lat": 34.632,
-      "lon": -120.611,
-      "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
     },
     {
       "name": "Vega-C | IRIDE 1",
@@ -80,15 +58,15 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-30T18:21:00Z",
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "net": "2026-12-30T01:20:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
     },
     {
       "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -102,15 +80,15 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
     },
     {
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "net": "2027-01-03T08:50:00Z",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2027-01-02T17:38:00Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
     },
     {
       "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -155,15 +133,37 @@
       "lon": 135.889502,
       "country": "Japan",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
+    },
+    {
+      "name": "Electron | Aspera",
+      "net": "2027-01-29T00:00:00Z",
+      "provider": "Rocket Lab",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "status": "To Be Determined",
+      "lat": -39.260881,
+      "lon": 177.865826,
+      "country": "New Zealand",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+    },
+    {
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2027-01-31T00:00:00Z",
+      "provider": "Arianespace",
+      "location": "Guiana Space Centre, French Guiana",
+      "status": "To Be Determined",
+      "lat": 5.256319,
+      "lon": -52.786838,
+      "country": "French Guiana",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
     }
   ],
   "recent": [
     {
-      "name": "Long March 2C | Unknown Payload",
+      "name": "Long March 2C | Yaogan 51-01 to 03",
       "net": "2026-12-24T14:27:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "location": "Xichang Satellite Launch Center, People's Republic of China",
-      "status": "Launch in Flight",
+      "status": "Launch Successful",
       "lat": 28.247059,
       "lon": 102.029008,
       "country": "China",
@@ -277,7 +277,7 @@
       "lat": -39.262833,
       "lon": 177.864469,
       "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
     },
     {
       "name": "Long March 12 | SatNet LEO Group 31",
@@ -288,7 +288,7 @@
       "lat": 19.59755,
       "lon": 110.936481,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-321",
@@ -299,7 +299,7 @@
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-53",
@@ -310,7 +310,7 @@
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
     }
   ]
 }

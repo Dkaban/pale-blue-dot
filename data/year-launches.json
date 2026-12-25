@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-24T14:50:28.214925+00:00",
+  "updated": "2026-12-25T14:46:31.219006+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 310,
@@ -8,10 +8,10 @@
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "name": "Long March 2C | Unknown Payload",
+      "name": "Long March 2C | Yaogan 51-01 to 03",
       "net": "2026-12-24T14:27:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
-      "status": "Launch in Flight",
+      "status": "Launch Successful",
       "site": "Xichang Satellite Launch Center, People's Republic of China",
       "pad": "Launch Complex 3 (LC-3/LA-1)",
       "pad_id": 66,
