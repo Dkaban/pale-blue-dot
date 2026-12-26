@@ -1,11 +1,39 @@
 {
   "year": 2026,
-  "updated": "2026-12-25T14:46:31.219006+00:00",
+  "updated": "2026-12-26T14:10:24.034768+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
-  "total": 310,
-  "geocoded": 310,
+  "total": 313,
+  "geocoded": 313,
   "launches": [
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "name": "Long March 4B | Yaogan 56-04 to 09",
+      "net": "2026-12-26T11:40:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "status": "Launch Successful",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Area 94 (SLS-2 / 603)",
+      "pad_id": 22,
+      "country": "China",
+      "lat": 40.960482,
+      "lon": 100.298059,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
+    },
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-26T05:30:00Z",
+      "provider": "Russian Space Forces",
+      "status": "Launch Successful",
+      "site": "Plesetsk Cosmodrome, Russian Federation",
+      "pad": "43/4 (43R)",
+      "pad_id": 85,
+      "country": "Russia",
+      "lat": 62.92883,
+      "lon": 40.457098,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
+    },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -943,6 +971,20 @@
       "lat": 19.59755,
       "lon": 110.936481,
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/?format=json"
+    },
+    {
+      "id": "f7478a55-a68d-4cf3-90e6-b5aa889eb141",
+      "name": "Minotaur I Lite | Mk 21-2B RV",
+      "net": "2026-10-09T07:43:00Z",
+      "provider": "Northrop Grumman Space Systems",
+      "status": "Launch Successful",
+      "site": "Vandenberg SFB, CA, USA",
+      "pad": "TP-01",
+      "pad_id": 262,
+      "country": "United States of America",
+      "lat": 34.804223,
+      "lon": -120.58887,
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f7478a55-a68d-4cf3-90e6-b5aa889eb141/?format=json"
     },
     {
       "id": "e0741415-6c63-4236-9736-24a6c04485bc",
