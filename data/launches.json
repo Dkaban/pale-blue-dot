@@ -1,21 +1,10 @@
 {
-  "updated": "2026-12-28T17:47:12.564689+00:00",
+  "updated": "2026-12-29T15:46:08.728330+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-28T09:44:25Z",
-      "provider": "Avio S.p.A",
-      "location": "Guiana Space Centre, French Guiana",
-      "status": "Launch Successful",
-      "lat": 5.236,
-      "lon": -52.775,
-      "country": "French Guiana",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
-    },
-    {
       "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2026-12-30T01:20:00Z",
+      "net": "2026-12-30T01:28:11Z",
       "provider": "SpaceX",
       "location": "Vandenberg SFB, CA, USA",
       "status": "Go for Launch",
@@ -155,6 +144,17 @@
       "lon": -80.60428186,
       "country": "United States of America",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/"
+    },
+    {
+      "name": "Astra Rocket 4 | Maiden Flight",
+      "net": "2027-01-31T00:00:00Z",
+      "provider": "Astra Space",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "status": "To Be Determined",
+      "lat": 37.9386111,
+      "lon": -75.4594162,
+      "country": "United States of America",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
     }
   ],
   "recent": [
@@ -200,7 +200,7 @@
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
     },
     {
       "name": "Long March 4B | Yaogan 56-04 to 09",
@@ -233,7 +233,7 @@
       "lat": 28.247059,
       "lon": 102.029008,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
     },
     {
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -244,7 +244,7 @@
       "lat": -39.262833,
       "lon": 177.864469,
       "country": "New Zealand",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/"
     },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -255,7 +255,7 @@
       "lat": 25.99677,
       "lon": -97.15799,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
     },
     {
       "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -266,7 +266,7 @@
       "lat": 40.969117,
       "lon": 100.343333,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/"
     },
     {
       "name": "Long March 8A | SatNet LEO Group 32",
@@ -277,7 +277,7 @@
       "lat": 19.597275,
       "lon": 110.930753,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -288,7 +288,7 @@
       "lat": 28.56194122,
       "lon": -80.57735736,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/"
     },
     {
       "name": "Long March 6A | Yaogan 50-05",
@@ -299,7 +299,7 @@
       "lat": 38.8583,
       "lon": 111.5802,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-491",
@@ -310,7 +310,7 @@
       "lat": 34.632,
       "lon": -120.611,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=api"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
     }
   ]
 }

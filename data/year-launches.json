@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-28T17:47:15.343377+00:00",
+  "updated": "2026-12-29T15:46:11.492606+00:00",
   "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "coverage": "Past launch records in Launch Library 2; orbital-focused default feed",
   "total": 317,
@@ -2486,8 +2486,8 @@
     },
     {
       "id": "e6cefffc-19a6-4a4b-a7f0-ebe907d5a6aa",
-      "name": "HASTE | Curveball",
-      "net": "2026-06-11T08:00:00Z",
+      "name": "HASTE | Need For Speed (Curveball)",
+      "net": "2026-06-11T08:14:00Z",
       "provider": "Rocket Lab",
       "status": "Launch Successful",
       "site": "Wallops Flight Facility, Virginia, USA",
@@ -3166,8 +3166,8 @@
       "pad": "Launch Complex 36A",
       "pad_id": 121,
       "country": "United States of America",
-      "lat": 28.4705556,
-      "lon": -80.542194,
+      "lat": 28.471819,
+      "lon": -80.538195,
       "url": "https://ll.thespacedevs.com/2.3.0/launches/53769468-bfd3-45c7-a52b-46a68ed7510f/?format=json"
     },
     {
