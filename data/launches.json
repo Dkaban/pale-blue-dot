@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-31T15:16:26.755460+00:00",
+  "updated": "2027-01-01T15:49:17.668729+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "net": "2027-01-07T23:49:00Z",
+      "net": "2027-01-07T23:59:00Z",
       "provider": "SpaceX",
       "location": "Cape Canaveral SFS, FL, USA",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "lat": 28.56194122,
       "lon": -80.57735736,
       "country": "United States of America",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -299,7 +299,7 @@
       "lat": 38.8583,
       "lon": 111.5802,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-491",
