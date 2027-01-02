@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:49:17.668729+00:00",
+  "updated": "2027-01-02T14:27:57.438416+00:00",
   "source": "https://thespacedevs.com/llapi",
   "upcoming": [
     {
@@ -299,7 +299,7 @@
       "lat": 38.8583,
       "lon": 111.5802,
       "country": "China",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-491",
